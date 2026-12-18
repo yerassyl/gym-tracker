@@ -23,7 +23,7 @@
       <h2>In short</h2>
       <ul>
         <li>Your workout data is stored on your device. You can choose to sign in with Apple and keep a private cloud copy of your data.</li>
-        <li>You can choose to share limited app usage analytics. We do not show ads, track you across other companies’ apps or websites, or sell your personal data.</li>
+        <li>We collect limited app usage analytics using a random installation identifier. You can disable analytics at any time. We do not show ads, track you across other companies’ apps or websites, or sell your data.</li>
         <li>Measurements imported from Apple Health stay on your device and are excluded from cloud sync and analytics.</li>
       </ul>
     </div>
@@ -40,7 +40,7 @@
 
     <h2>Optional account and cloud sync</h2>
     <p>Signing in is optional. If you choose Sign in with Apple, we use <a href="https://supabase.com/privacy">Supabase</a> to authenticate you and maintain a private cloud copy of your records. Apple provides an account identifier and the email address you choose to share (which may be an Apple private relay address). We use these to establish and manage your account. We never receive your Apple ID password.</p>
-    <p>While you are signed in, eligible workout records, templates, manually entered body measurements, training profile and preferences are synchronized so you can restore them on another device. Measurements imported from Apple Health and your analytics consent are excluded from the cloud copy. Signing out stops synchronization. You can delete your account and its cloud data in the app.</p>
+    <p>While you are signed in, eligible workout records, templates, manually entered body measurements, training profile and preferences are synchronized so you can restore them on another device. Measurements imported from Apple Health and your analytics preference are excluded from the cloud copy. Signing out stops synchronization. You can delete your account and its cloud data in the app.</p>
 
     <h2>Apple Health</h2>
     <p>Apple Health access is turned on only if you choose to, and only with your permission in the iOS system dialog.</p>
@@ -59,15 +59,15 @@
     <h2>Subscription</h2>
     <p>Subscriptions are purchased through Apple. We do not receive your payment card details from Apple. To check subscription status the app uses RevenueCat, which receives a random anonymous app user ID and your App Store purchase records. See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>. You can manage or cancel your subscription in Settings → your name → Subscriptions.</p>
 
-    <h2>Optional usage analytics</h2>
-    <p>With your permission, Rost sends limited product-usage events to <a href="https://posthog.com/privacy">PostHog</a>, our analytics service. We use these events to understand how people move through the app, improve onboarding and the subscription experience, and investigate technical failures.</p>
+    <h2>Usage analytics</h2>
+    <p>Rost automatically collects limited usage events through <a href="https://posthog.com/privacy">PostHog</a>, our analytics service, using a random installation identifier instead of your account identity. We use this information for our legitimate interest in understanding and improving the app, onboarding and subscription experience, and investigating technical failures, where permitted by applicable law.</p>
     <ul>
       <li>a randomly generated pseudonymous installation identifier, event timestamps, app version and operating system;</li>
       <li>onboarding screen identifiers, transitions, time on a screen, returns, skips and app backgrounding;</li>
       <li>technical error categories and subscription interactions and outcomes, including chosen monthly or annual plan and trial status.</li>
     </ul>
-    <p>PostHog receives these data as our service provider. Network requests may expose an IP address to the service. We disable geographic enrichment, session recordings, automatic interaction capture and automatic exception collection. Analytics do not contain your name, email, account identifier, workout records, body measurements, onboarding answers or Apple Health data.</p>
-    <p>Usage analytics are optional and off until you choose Allow usage analytics in Settings or on the subscription screen. You can withdraw permission at any time using Disable usage analytics in either place. Withdrawal stops further collection, discards unsent events and resets the analytics identifier. It does not automatically delete events already sent.</p>
+    <p>PostHog receives these data as our analytics service provider for the purposes described above. We do not sell analytics data, disclose it for advertising, or use it to identify you. Network requests may expose an IP address to the service. We disable geographic enrichment, session recordings, automatic interaction capture and automatic exception collection. Analytics do not contain your name, email, account identifier, workout records, body measurements, onboarding answers or Apple Health data.</p>
+    <p>Usage analytics are enabled by default. You can disable them at any time by selecting Disable usage analytics in Settings or on the subscription screen. Disabling analytics stops further collection, discards unsent events and resets the analytics identifier. It does not automatically delete events already sent. Your opt-out is preserved when you delete your local data.</p>
     <p>We retain analytics events for the time needed to understand and improve the app, subject to the event retention settings in our analytics service. To request access to or deletion of previously collected analytics, contact <a href="mailto:support@rostgym.app">support@rostgym.app</a>. Because the installation identifier is separate from your account, we may need information that enables us to locate the relevant events. See <a href="https://posthog.com/docs/privacy/data-storage">PostHog’s data retention information</a>.</p>
 
     <h2>When data leaves your phone at your request</h2>
@@ -95,7 +95,7 @@
     <p>The app is not intended for children under 13. We do not knowingly collect personal data from children under 13.</p>
 
     <h2>Your rights</h2>
-    <p>You can view, correct, export and delete your workout data in the app, manage your account and withdraw analytics consent. You can also request access, correction, deletion or other rights under applicable privacy law. For any question or request about personal data, write to <a href="mailto:support@rostgym.app">support@rostgym.app</a>; we reply within 30 days.</p>
+    <p>You can view, correct, export and delete your workout data in the app, manage your account and disable analytics. You can also request access, correction, deletion or other rights under applicable privacy law. For any question or request about personal data, write to <a href="mailto:support@rostgym.app">support@rostgym.app</a>; we reply within 30 days.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be published on this page with a new date. We will also mention material changes in the app update notes.</p>
@@ -114,7 +114,7 @@
       <h2>Коротко</h2>
       <ul>
         <li>Данные о тренировках хранятся на вашем устройстве. При желании вы можете войти с Apple и хранить личную облачную копию данных.</li>
-        <li>Вы можете разрешить сбор ограниченной аналитики использования. Мы не показываем рекламу, не отслеживаем вас в приложениях и на сайтах других компаний и не продаём персональные данные.</li>
+        <li>Мы собираем ограниченную аналитику использования приложения со случайным идентификатором установки. Вы можете отключить аналитику в любой момент. Мы не показываем рекламу, не отслеживаем вас в приложениях и на сайтах других компаний и не продаём ваши данные.</li>
         <li>Замеры, импортированные из Apple Здоровье, остаются на вашем устройстве и исключены из облачной синхронизации и аналитики.</li>
       </ul>
     </div>
@@ -131,7 +131,7 @@
 
     <h2>Необязательный аккаунт и облачная синхронизация</h2>
     <p>Вход в аккаунт необязателен. Если вы выбрали «Войти с Apple», мы используем <a href="https://supabase.com/privacy">Supabase</a> для аутентификации и хранения личной облачной копии данных. Apple передаёт идентификатор аккаунта и выбранный вами адрес электронной почты (в том числе скрытый адрес Apple). Они нужны для создания аккаунта и управления им. Пароль Apple ID мы не получаем.</p>
-    <p>Пока вы вошли в аккаунт, записи тренировок, шаблоны, введённые вручную замеры тела, профиль и настройки тренировок синхронизируются для восстановления на другом устройстве. Замеры, импортированные из Apple Здоровье, и согласие на аналитику не входят в облачную копию. При выходе из аккаунта синхронизация прекращается. Вы можете удалить аккаунт и облачную копию в приложении.</p>
+    <p>Пока вы вошли в аккаунт, записи тренировок, шаблоны, введённые вручную замеры тела, профиль и настройки тренировок синхронизируются для восстановления на другом устройстве. Замеры, импортированные из Apple Здоровье, и настройка аналитики не входят в облачную копию. При выходе из аккаунта синхронизация прекращается. Вы можете удалить аккаунт и облачную копию в приложении.</p>
 
     <h2>Apple Здоровье</h2>
     <p>Доступ к Apple Здоровье включается только по вашему выбору и только с вашего разрешения в системном окне iOS.</p>
@@ -150,15 +150,15 @@
     <h2>Подписка</h2>
     <p>Покупка подписки проходит через Apple. Мы не получаем данные вашей платёжной карты от Apple. Для проверки статуса подписки используется сервис RevenueCat: ему передаются случайный анонимный идентификатор приложения и сведения о покупках из App Store. Подробнее — в <a href="https://www.revenuecat.com/privacy">политике конфиденциальности RevenueCat</a>. Управлять подпиской и отменить её можно в «Настройки» → ваше имя → «Подписки».</p>
 
-    <h2>Необязательная аналитика использования</h2>
-    <p>С вашего разрешения Rost отправляет ограниченные события использования приложения в сервис аналитики <a href="https://posthog.com/privacy">PostHog</a>. Мы используем эти события, чтобы понимать, как пользователи проходят онбординг, улучшать приложение и процесс оформления подписки, а также выявлять технические ошибки.</p>
+    <h2>Аналитика использования приложения</h2>
+    <p>Rost автоматически собирает ограниченные события использования приложения через сервис аналитики <a href="https://posthog.com/privacy">PostHog</a>, используя случайный идентификатор установки вместо идентификатора вашего аккаунта. Мы обрабатываем эти данные в наших законных интересах для анализа и улучшения приложения, онбординга и процесса оформления подписки, а также для выявления технических ошибок, если это допускается применимым законодательством.</p>
     <ul>
       <li>случайный псевдонимный идентификатор установки, время события, версия приложения и операционная система;</li>
       <li>идентификаторы экранов онбординга, переходы, время на экране, возвраты, пропуски и сворачивание приложения;</li>
       <li>категории технических ошибок, действия с подпиской и их результаты, в том числе выбранный месячный или годовой тариф и статус пробного периода.</li>
     </ul>
-    <p>PostHog получает эти данные как наш поставщик услуг. При обработке сетевых запросов сервис может получать IP-адрес. Мы отключили определение местоположения по IP, запись сеансов, автоматический сбор действий и исключений. В аналитику не включаются ваше имя, электронная почта, идентификатор аккаунта, тренировки, замеры тела, ответы на вопросы онбординга и данные Apple Здоровье.</p>
-    <p>Аналитика необязательна и выключена, пока вы не выберете «Разрешить аналитику» в настройках или на экране подписки. Вы можете в любой момент отозвать согласие, выбрав «Отключить аналитику» там же. Отзыв прекращает дальнейший сбор, удаляет неотправленные события и сбрасывает идентификатор аналитики. Уже отправленные события автоматически не удаляются.</p>
+    <p>PostHog получает эти данные как наш поставщик услуг аналитики для описанных выше целей. Мы не продаём данные аналитики, не раскрываем их для рекламы и не используем для установления вашей личности. При обработке сетевых запросов сервис может получать IP-адрес. Мы отключили определение местоположения по IP, запись сеансов, автоматический сбор действий и исключений. В аналитику не включаются ваше имя, электронная почта, идентификатор аккаунта, тренировки, замеры тела, ответы на вопросы онбординга и данные Apple Здоровье.</p>
+    <p>Аналитика включена по умолчанию. Вы можете отключить её в любой момент, выбрав «Отключить аналитику» в настройках или на экране подписки. Отключение прекращает дальнейший сбор, удаляет неотправленные события и сбрасывает идентификатор аналитики. Уже отправленные события автоматически не удаляются. При удалении локальных данных выбранное отключение аналитики сохраняется.</p>
     <p>Мы храним события аналитики, пока это необходимо для анализа и улучшения приложения, в пределах срока хранения событий, установленного в сервисе аналитики. Запросить доступ к ранее собранной аналитике или её удаление можно по адресу <a href="mailto:support@rostgym.app">support@rostgym.app</a>. Поскольку идентификатор установки не связан с аккаунтом, для поиска нужных событий нам может потребоваться дополнительная информация. Подробнее — в <a href="https://posthog.com/docs/privacy/data-storage">документации PostHog о хранении данных</a>.</p>
 
     <h2>Когда данные покидают телефон по вашей команде</h2>
@@ -186,7 +186,7 @@
     <p>Приложение не предназначено для детей младше 13 лет. Мы намеренно не собираем персональные данные детей младше 13 лет.</p>
 
     <h2>Ваши права</h2>
-    <p>Вы можете просматривать, исправлять, экспортировать и удалять данные о тренировках, управлять аккаунтом и отзывать согласие на аналитику. Вы также можете запросить доступ, исправление, удаление данных или осуществить другие права согласно применимому законодательству о конфиденциальности. Если у вас есть вопрос или запрос по персональным данным, напишите на <a href="mailto:support@rostgym.app">support@rostgym.app</a> — мы ответим в течение 30 дней.</p>
+    <p>Вы можете просматривать, исправлять, экспортировать и удалять данные о тренировках, управлять аккаунтом и отключать аналитику. Вы также можете запросить доступ, исправление, удаление данных или осуществить другие права согласно применимому законодательству о конфиденциальности. Если у вас есть вопрос или запрос по персональным данным, напишите на <a href="mailto:support@rostgym.app">support@rostgym.app</a> — мы ответим в течение 30 дней.</p>
 
     <h2>Изменения политики</h2>
     <p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой. О существенных изменениях мы также сообщим в описании обновления приложения.</p>
